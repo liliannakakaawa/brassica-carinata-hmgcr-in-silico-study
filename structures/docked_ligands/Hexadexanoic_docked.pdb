@@ -1,0 +1,20 @@
+REMARK   4 XXXX COMPLIES WITH FORMAT V. 2.0
+HETATM    1  C   UNK N   1      18.272 -42.930  20.109  0.00  0.00      HMGC C  
+HETATM    2  C   UNK N   1      19.502 -43.709  20.617  0.00  0.00      HMGC C  
+HETATM    3  C   UNK N   1      19.777 -44.960  19.759  0.00  0.00      HMGC C  
+HETATM    4  C   UNK N   1      20.662 -44.635  18.540  0.00  0.00      HMGC C  
+HETATM    5  C   UNK N   1      21.097 -45.908  17.787  0.00  0.00      HMGC C  
+HETATM    6  C   UNK N   1      20.110 -46.258  16.656  0.00  0.00      HMGC C  
+HETATM    7  C   UNK N   1      19.255 -47.495  16.991  0.00  0.00      HMGC C  
+HETATM    8  C   UNK N   1      18.252 -47.805  15.863  0.00  0.00      HMGC C  
+HETATM    9  C   UNK N   1      17.980 -49.313  15.745  0.00  0.00      HMGC C  
+HETATM   10  C   UNK N   1      17.182 -49.645  14.483  0.00  0.00      HMGC C  
+HETATM   11  C   UNK N   1      18.285 -41.463  20.582  0.00  0.00      HMGC C  
+HETATM   12  C   UNK N   1      17.133 -41.171  21.565  0.00  0.00      HMGC C  
+HETATM   13  C   UNK N   1      15.837 -41.887  21.140  0.00  0.00      HMGC C  
+HETATM   14  C   UNK N   1      14.823 -41.970  22.294  0.00  0.00      HMGC C  
+HETATM   15  C   UNK N   1      13.381 -42.049  21.757  0.00  0.00      HMGC C  
+HETATM   16  C   UNK N   1      12.328 -41.799  22.809  0.00  0.00      HMGC C  
+HETATM   17  O   UNK N   1      11.820 -40.696  22.941  0.00  0.00      HMGC O  
+HETATM   18  O   UNK N   1      11.948 -42.816  23.614  0.00  0.00      HMGC O  
+HETATM   19  H   UNK N   1      11.476 -43.584  23.263  0.00  0.00      HMGC H  
