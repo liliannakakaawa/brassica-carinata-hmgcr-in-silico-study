@@ -13,7 +13,7 @@ Plant-derived compounds had reported binding affinities ranging from **−4.6 to
 The manuscript identifies vitamin E, α-linolenic acid, linoleic acid, and phytol as candidates for further experimental investigation.
 
 ## Workflow
-1. Selection of compounds from the *B. carinata* microgreen GC–MS profile.
+1. Selection of compounds from the *B. carinata* microgreen GC-MS profile.
 2. Retrieval of ligand structures from PubChem and preparation using PyRx/Open Babel.
 3. Preparation of human HMG-CoA reductase structure 1HW9.
 4. PASS Online biological activity prediction.
@@ -23,22 +23,20 @@ The manuscript identifies vitamin E, α-linolenic acid, linoleic acid, and phyto
 8. Toxicity prediction using ProTox-II.
 
 ## Repository layout
-- `data/gcms/` — original GC–MS workbook and source notes
-- `data/protein/` — original and prepared protein structures
-- `data/ligand_sources/` — ligand source files, if retained
-- `structures/docked_ligands/` — docked ligand coordinate files
-- `results/docking/` — docking score table and available outputs
-- `results/protein_ligand_interactions/` — interaction summary table
-- `results/PASS/` — PASS prediction table
-- `results/SwissADME/` — SwissADME results table
-- `results/ProTox-II/` — ProTox-II toxicity table
-- `figures/` — protein structure and 2D/3D interaction images
-- `docs/` — methods/parameters record and data manifest
+- `data/gcms/` - original GC–MS workbook and source notes
+- `data/protein/` - original and prepared protein structures
+- `data/ligand_sources/` - ligand source files, if retained
+- `structures/docked_ligands/` - docked ligand coordinate files
+- `results/docking/` - docking score table and available outputs
+- `results/protein_ligand_interactions/` - interaction summary table
+- `results/PASS/` - PASS prediction table
+- `results/SwissADME/` - SwissADME results table
+- `results/ProTox-II/` - ProTox-II toxicity table
+- `figures/` - protein structure and 2D/3D interaction images
+- `docs/` - methods/parameters record and data manifest
 
 ## Software and resources
 PyRx 0.8; Open Babel; AutoDock Vina; PyMOL 3.1.8; BIOVIA Discovery Studio Visualizer; PASS Online; SwissADME; ProTox-II; PubChem; RCSB Protein Data Bank (1HW9).
-
-Record software versions and parameters only where confirmed from saved records.
 
 ## Reproducibility and data notes
 - Preserve the original GC–MS workbook unchanged.
@@ -51,4 +49,9 @@ Record software versions and parameters only where confirmed from saved records.
 Docking scores are approximate scoring-function outputs, not experimental binding constants. PASS, SwissADME, and ProTox-II outputs are predictions. The study does not establish HMG-CoA reductase inhibition in vitro or in vivo.
 
 ## Citation and sharing
-A formal citation will be added when publication details are finalised. Before making this repository public, confirm that all co-authors agree to sharing the data and figures. Do not upload the full unpublished manuscript unless co-authors and the target journal permit it.
+
+This repository documents the computational workflow and
+results of the study. A formal citation will be provided
+following publication of the associated manuscript.
+Please contact the corresponding author for information
+about reuse of the research data and materials.
