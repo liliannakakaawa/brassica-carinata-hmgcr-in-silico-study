@@ -3,7 +3,7 @@
 ## Project overview
 This repository documents an in silico investigation of selected phytochemicals from the GC–MS profile of *Brassica carinata* microgreens, evaluated against human HMG-CoA reductase (PDB ID: **1HW9**). Atorvastatin was included as a reference compound.
 
-The workflow included ligand preparation, PASS Online activity prediction, molecular docking using AutoDock Vina through PyRx, protein–ligand interaction analysis using BIOVIA Discovery Studio Visualizer, SwissADME prediction, and ProTox-II toxicity prediction.
+The workflow included ligand preparation, PASS Online activity prediction, molecular docking using AutoDock Vina through PyRx, protein-ligand interaction analysis using BIOVIA Discovery Studio Visualizer, SwissADME prediction, and ProTox-II toxicity prediction.
 
 **Interpretation:** These are computational predictions, not experimental evidence of enzyme inhibition, therapeutic efficacy, or safety. Experimental validation is required.
 
@@ -18,12 +18,12 @@ The manuscript identifies vitamin E, α-linolenic acid, linoleic acid, and phyto
 3. Preparation of human HMG-CoA reductase structure 1HW9.
 4. PASS Online biological activity prediction.
 5. Molecular docking using AutoDock Vina through PyRx.
-6. Protein–ligand interaction analysis in Discovery Studio Visualizer.
+6. Protein-ligand interaction analysis in Discovery Studio Visualizer.
 7. ADME/drug-likeness prediction using SwissADME.
 8. Toxicity prediction using ProTox-II.
 
 ## Repository layout
-- `data/gcms/` - original GC–MS workbook and source notes
+- `data/gcms/` - original GC-MS workbook and source notes
 - `data/protein/` - original and prepared protein structures
 - `data/ligand_sources/` - ligand source files, if retained
 - `structures/docked_ligands/` - docked ligand coordinate files
