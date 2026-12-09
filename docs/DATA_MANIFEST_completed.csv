@@ -1,0 +1,34 @@
+﻿filename,folder,description,source_or_software,notes
+RESULTS_MICROGREENS (1).xlsx,data/gcms/,GC-MS results workbook for Brassica carinata microgreens.,Previously reported GC-MS dataset; see the study references.,Original workbook retained. Confirm the corresponding publication/reference before final citation.
+Alpha linoleic.sdf,data/ligand_sources/,Ligand structure file for the compound labelled Alpha linoleic in the project records.,PubChem (as described in the manuscript methods).,Preserve the original filename; verify the exact compound identity/name before publication.
+Atorvastatin.sdf,data/ligand_sources/,Atorvastatin reference ligand structure.,PubChem (as described in the manuscript methods).,Reference compound used for comparison.
+Cholesterol.sdf,data/ligand_sources/,Cholesterol ligand structure file.,PubChem (as described in the manuscript methods).,Retained ligand source file; role in the final analysis should be described accurately.
+Erucic acid.sdf,data/ligand_sources/,Erucic acid ligand structure.,PubChem (as described in the manuscript methods).,
+Ethyl 2-hydroxy-1-.sdf,data/ligand_sources/,Ligand structure file labelled Ethyl 2-hydroxy-1 in the project records.,PubChem (as described in the manuscript methods).,Compound name is abbreviated in the saved filename; confirm full chemical name.
+"Ethyl 9,12,15-octadecatrienoate.sdf",data/ligand_sources/,"Ethyl 9,12,15-octadecatrienoate ligand structure.",PubChem (as described in the manuscript methods).,A corresponding docked PDB file was not visible in the supplied repository screenshot; check whether one exists.
+Ethyl hexadecanoate.sdf,data/ligand_sources/,Ethyl hexadecanoate ligand structure.,PubChem (as described in the manuscript methods).,
+Hexadecanoic acid.sdf,data/ligand_sources/,Hexadecanoic acid ligand structure.,PubChem (as described in the manuscript methods).,Also known as palmitic acid.
+Linoleic acid.sdf,data/ligand_sources/,Linoleic acid ligand structure.,PubChem (as described in the manuscript methods).,
+"Methyl 7,10,13-hexadecatrienoate.sdf",data/ligand_sources/,"Methyl 7,10,13-hexadecatrienoate ligand structure.",PubChem (as described in the manuscript methods).,
+Phytol.sdf,data/ligand_sources/,Phytol ligand structure.,PubChem (as described in the manuscript methods).,
+Vitamin E.sdf,data/ligand_sources/,Vitamin E ligand structure.,PubChem (as described in the manuscript methods).,Specify the exact Vitamin E form/isomer if recorded in the original work.
+methyl linoleate.sdf,data/ligand_sources/,Methyl linoleate ligand structure.,PubChem (as described in the manuscript methods).,
+1HW9_original.pdb,data/protein/,Original downloaded human HMG-CoA reductase structure.,RCSB Protein Data Bank; PDB ID 1HW9.,Keep unchanged as the original downloaded structure.
+HMGCoA_clean.pdb,data/protein/,Prepared/cleaned HMG-CoA reductase protein structure used in the docking workflow.,Protein preparation workflow described in the manuscript.,Record the exact preparation software/version and steps in METHODS_AND_PARAMETERS.md when confirmed.
+Alpha_linoleic_docked.pdb,structures/docked_ligands/,Saved docked pose structure for the ligand labelled Alpha linoleic.,Saved docking structure; docking performed using PyRx/AutoDock Vina as described in the manuscript.,Verify the exact compound name and retain the original filename.
+Atorvastatin_docked.pdb,structures/docked_ligands/,Saved docked pose structure for atorvastatin.,Saved docking structure; PyRx/AutoDock Vina.,Reference ligand.
+Cholesterol_docked.pdb,structures/docked_ligands/,Saved docked pose structure for cholesterol.,Saved docking structure; PyRx/AutoDock Vina.,Confirm its role in the reported analysis.
+Ethyl hexadecanoate_docked.pdb,structures/docked_ligands/,Saved docked pose structure for ethyl hexadecanoate.,Saved docking structure; PyRx/AutoDock Vina.,
+Ethyl2-hydroxy-1_docked.pdb,structures/docked_ligands/,Saved docked pose structure for the compound labelled Ethyl 2-hydroxy-1.,Saved docking structure; PyRx/AutoDock Vina.,Confirm full chemical name.
+Euric acid_docked.pdb,structures/docked_ligands/,Saved docked pose structure for the compound labelled Euric acid in the filename.,Saved docking structure; PyRx/AutoDock Vina.,Filename appears to contain a spelling variation; verify whether this is Erucic acid before renaming.
+Hexadecanoic_docked.pdb,structures/docked_ligands/,Saved docked pose structure for hexadecanoic acid.,Saved docking structure; PyRx/AutoDock Vina.,
+Linoleicacid_docked.pdb,structures/docked_ligands/,Saved docked pose structure for linoleic acid.,Saved docking structure; PyRx/AutoDock Vina.,
+"Methyl 7,10,13-hexadecatrienoate_docked.pdb",structures/docked_ligands/,"Saved docked pose structure for methyl 7,10,13-hexadecatrienoate.",Saved docking structure; PyRx/AutoDock Vina.,Filename was partially truncated in the screenshot; confirm exact spelling.
+Methyllinoleate_docked.pdb,structures/docked_ligands/,Saved docked pose structure for methyl linoleate.,Saved docking structure; PyRx/AutoDock Vina.,
+Phytol_docked.pdb,structures/docked_ligands/,Saved docked pose structure for phytol.,Saved docking structure; PyRx/AutoDock Vina.,
+Vitamin E_docked.pdb,structures/docked_ligands/,Saved docked pose structure for vitamin E.,Saved docking structure; PyRx/AutoDock Vina.,
+Pass online results.docx,results/PASS/,Saved PASS Online prediction results table/document.,PASS Online.,Predicted activities; not experimental validation.
+ADME TABLE.docx,results/SwissADME/,Saved SwissADME results table/document.,SwissADME.,Predicted physicochemical and ADME properties.
+TOXICITY PREDICTION.docx,results/ProTox-II/,Saved toxicity prediction results table/document.,ProTox-II (confirm exact version used).,Predictions only; confirm whether ProTox-II or ProTox 3.0 was used.
+Binding affinities.xlsx,results/docking/,Spreadsheet containing recorded docking binding-affinity scores.,"AutoDock Vina via PyRx, as described in the manuscript.",Recorded scores; original Vina log/PDBQT output files were not confirmed.
+PROTEIN LIGAND INTERACTIONS (full filename to confirm),results/protein_ligand_interactions/,Saved table of interacting residues and major interaction types for selected docked ligands.,"Discovery Studio Visualizer, as described in the manuscript.",Full uploaded filename was truncated in the screenshot; update this entry to match the exact filename.
